@@ -11,3 +11,4 @@
 # Phase three
 
 - Move frontend to partial updates
+- Deprecate `PATCH /topics/:id/content`
