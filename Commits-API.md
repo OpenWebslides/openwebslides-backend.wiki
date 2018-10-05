@@ -1,12 +1,13 @@
 # Phase one
 
-Goal: Allowing full updates to the content within the context of a Commit API
-Secondary goal: Allowing the client to query the commits
+Require `message` attribute on the topic content update endpoint: `PATCH /topics/:id/content`
+Implement Commit API: `GET /topics/:id/commits`
 
 # Phase two
 
-Goal: Enforcing data consistency on updates
+Implement Commit API: `POST /commits` for partial updates
+Add required `previousCommitHash` attribute on  topic content update endpoint: `PATCH /topics/:id/content`
 
 # Phase three
 
-Goal: Allowing partial updates to the content
+Move frontend to partial updates
